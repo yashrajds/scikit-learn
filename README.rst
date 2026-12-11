@@ -1,5 +1,7 @@
 .. -*- mode: rst -*-
 
+Personal learning fork by yashrajds. See `LEARNING_NOTES.md <https://github.com/yashrajds/scikit-learn/blob/main/LEARNING_NOTES.md>`_ for my study plan. Original project: `scikit-learn/scikit-learn <https://github.com/scikit-learn/scikit-learn>`_.
+
 |GitHubActions| |Codecov| |CircleCI| |Nightly wheels| |Ruff| |PythonVersion| |PyPI| |DOI| |Benchmark|
 
 
